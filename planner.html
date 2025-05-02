@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner - EcoTravel</title>
+    <link rel="stylesheet" href="stylep.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>EcoTravel</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-btn">Home <i class="fas fa-home"></i></a>
+            <a href="destinations.html" class="nav-btn">Destinations <i class="fas fa-map-marker-alt"></i></a>
+            <a href="planner.html" class="nav-btn active">Trip Planner <i class="fas fa-route"></i></a>
+            <a href="contact.html" class="contact-btn">Contact Us</a>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>Plan Your Eco-Adventure</h1>
+        <p>Create a customized sustainable travel itinerary that matches your interests and values</p>
+    </section>
+
+    <section class="planner-container">
+        <div class="planner-sidebar">
+            <div class="planner-progress">
+                <div class="progress-step active">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Preferences</div>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Destinations</div>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Activities</div>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <div class="step-number">4</div>
+                    <div class="step-label">Accommodations</div>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <div class="step-number">5</div>
+                    <div class="step-label">Review</div>
+                </div>
+            </div>
+
+            <div class="eco-impact-meter">
+                <h3>Your Trip's Eco-Impact</h3>
+                <div class="meter-container">
+                    <div class="meter-bar">
+                        <div class="meter-progress" style="width: 20%"></div>
+                    </div>
+                    <div class="meter-label">Great! Low Carbon Footprint</div>
+                </div>
+                <div class="impact-stats">
+                    <div class="impact-stat">
+                        <span class="impact-number">75%</span>
+                        <span class="impact-label">Carbon Offset</span>
+                    </div>
+                    <div class="impact-stat">
+                        <span class="impact-number">85%</span>
+                        <span class="impact-label">Local Businesses</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="planner-main">
+            <div class="planner-step active" id="step-1">
+                <h2>Travel Preferences</h2>
+                <p class="step-description">Tell us about your travel style and priorities to create a personalized eco-friendly itinerary.</p>
+                
+                <form class="preferences-form">
+                    <div class="form-group">
+                        <label>When do you want to travel?</label>
+                        <div class="date-inputs">
+                            <div class="date-input">
+                                <label>Start Date</label>
+                                <input type="date" id="start-date">
+                            </div>
+                            <div class="date-input">
+                                <label>End Date</label>
+                                <input type="date" id="end-date">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Number of Travelers</label>
+                        <div class="travelers-input">
+                            <input type="number" min="1" value="2">
+                            <span class="input-icon"><i class="fas fa-user-friends"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>What's your budget range?</label>
+                        <select id="budget-range">
+                            <option value="budget">Budget-Friendly</option>
+                            <option value="moderate" selected>Moderate</option>
+                            <option value="luxury">Luxury</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>What type of experiences are you looking for?</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked> Nature & Wildlife
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox"> Cultural Immersion
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox"> Adventure Activities
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox"> Wellness & Relaxation
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox"> Volunteer Opportunities
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>What's your sustainability priority?</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="sustainability" checked> Carbon Footprint
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="sustainability"> Local Community Support
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="sustainability"> Conservation Efforts
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="sustainability"> All Equally Important
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="next-step-btn">Next: Choose Destinations <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="planner-tips">
+                <h3><i class="fas fa-lightbulb"></i> Planning Tips</h3>
+                <div class="tip">
+                    <p><strong>Travel Seasonality:</strong> Consider traveling during shoulder season for fewer crowds and greater sustainability impact.</p>
+                </div>
+                <div class="tip">
+                    <p><strong>Carbon Offset:</strong> All our itineraries include options for carbon offsetting your journey through verified projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="eco-partners">
+        <h3>Our Sustainability Partners</h3>
+        <div class="partners-grid">
+            <div class="partner">
+                <img src="https://via.placeholder.com/150" alt="Partner logo">
+                <span>Carbon Neutral</span>
+            </div>
+            <div class="partner">
+                <img src="https://via.placeholder.com/150" alt="Partner logo">
+                <span>Green Globe</span>
+            </div>
+            <div class="partner">
+                <img src="https://via.placeholder.com/150" alt="Partner logo">
+                <span>Rainforest Alliance</span>
+            </div>
+            <div class="partner">
+                <img src="https://via.placeholder.com/150" alt="Partner logo">
+                <span>Earth Check</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-leaf"></i>
+                <span>EcoTravel</span>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Discover</h4>
+                    <a href="destinations.html">Destinations</a>
+                    <a href="experiences.html">Experiences</a>
+                    <a href="accommodations.html">Accommodations</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="sustainability.html">Sustainability</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <a href="contact.html">Contact</a>
+                    <a href="faq.html">FAQs</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                </div>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Subscribe to Our Newsletter</h4>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EcoTravel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
